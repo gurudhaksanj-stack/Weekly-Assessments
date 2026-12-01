@@ -1,0 +1,12 @@
+{"ticket":"I cancelled my subscription last week, but another payment was deducted today.","category":"Billing"}
+{"ticket":"My refund was approved, but the amount has not appeared in my bank account.","category":"Billing"}
+{"ticket":"I can access my account, but my latest invoice contains an unexpected charge.","category":"Billing"}
+{"ticket":"I need to change the card used for my next subscription renewal.","category":"Billing"}
+{"ticket":"My password reset link keeps showing an internal server error.","category":"Technical"}
+{"ticket":"The application works on my phone but crashes on my laptop.","category":"Technical"}
+{"ticket":"I can log in successfully, but the dashboard keeps loading without displaying data.","category":"Technical"}
+{"ticket":"The file upload completes, but the application displays an error afterward.","category":"Technical"}
+{"ticket":"I want to transfer my existing subscription and its history to a new email address.","category":"Account"}
+{"ticket":"Someone changed my registered phone number without my permission.","category":"Account"}
+{"ticket":"I can access the website, but my account profile shows another person's information.","category":"Account"}
+{"ticket":"Please deactivate my old account without affecting my current subscription.","category":"Account"}
