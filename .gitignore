@@ -5,3 +5,6 @@ __pycache__/
 *.py[cod]
 .venv/
 .env
+
+# Generated vector database
+vector_db/

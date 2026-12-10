@@ -1,0 +1,11 @@
+﻿question_id,question,expected_source,expected_page,BM25,Vector,Hybrid,Hybrid + Rerank
+1,Who is responsible for the recruitment process?,policy.pdf,Page 2,Y,Y,Y,Y
+2,What is manpower planning and who is responsible for it?,policy.pdf,Page 2,Y,Y,Y,Y
+3,Which documents must employees submit during joining?,policy.pdf,Page 5,N,N,Y,Y
+4,What is the minimum work duration required for maternity leave eligibility?,policy.pdf,Page 7,Y,Y,Y,Y
+5,How many paid leaves are available during the first six months and afterward?,policy.pdf,Page 9,Y,Y,Y,Y
+6,When should employees mark their attendance?,policy.pdf,Page 8,Y,Y,Y,Y
+7,By which date is monthly salary credited to the employee's bank account?,policy.pdf,Page 11,Y,Y,Y,Y
+8,What is the medical insurance coverage provided to employees?,policy.pdf,Page 12,Y,Y,Y,Y
+9,Where should an employee check the applicable resignation notice period?,policy.pdf,Page 14,Y,Y,Y,Y
+10,How long can a Performance Improvement Plan period last?,policy.pdf,Page 24,Y,Y,Y,Y
