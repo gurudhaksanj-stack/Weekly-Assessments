@@ -1,0 +1,8 @@
+{
+  "database_initialized": true,
+  "sql_tools": true,
+  "employee_hr_access_test": true,
+  "drop_table_blocked": true,
+  "routing_questions": 6,
+  "connector_design": true
+}

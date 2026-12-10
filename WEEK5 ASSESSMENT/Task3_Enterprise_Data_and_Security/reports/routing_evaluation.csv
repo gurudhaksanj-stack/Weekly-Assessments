@@ -1,0 +1,7 @@
+question,role,route
+What is the leave policy?,employee,RAG
+What is the attendance policy?,employee,RAG
+Show leave balance,employee,SQL
+How many employees are in IT?,hr,SQL
+What is the leave policy and how many employees are in IT?,hr,BOTH
+What is the salary revision policy?,employee,RAG

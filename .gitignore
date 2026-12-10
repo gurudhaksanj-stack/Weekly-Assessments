@@ -8,3 +8,6 @@ __pycache__/
 
 # Generated vector database
 vector_db/
+
+*.db
+

@@ -1,0 +1,15 @@
+{
+  "connector": "Google Drive Sandbox",
+  "sync_schedule": "Every 15 minutes",
+  "last_synced_at": "2026-12-10T08:12:13.743877+00:00",
+  "sync_logic": [
+    "Read files from the configured Google Drive folder",
+    "Compare modifiedTime and document hash",
+    "Process only new or changed files",
+    "Update document chunks and metadata",
+    "Delete indexed chunks for removed files",
+    "Update last_synced_at after successful sync",
+    "Do not advance last_synced_at after failed sync"
+  ],
+  "security": "Use OAuth with minimum required permissions"
+}
