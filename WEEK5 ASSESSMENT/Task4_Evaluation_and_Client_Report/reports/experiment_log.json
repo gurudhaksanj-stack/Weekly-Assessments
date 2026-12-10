@@ -1,0 +1,22 @@
+{
+    "generated_at": "2026-12-10T17:01:28.603938",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "top_k": 10,
+    "final_k": 5,
+    "total_questions": 15,
+    "configurations": {
+        "Config A - Hybrid Search": {
+            "total": 15,
+            "correct_unknown": 3,
+            "answered": 11
+        },
+        "Config B - Hybrid + Reranker": {
+            "total": 15,
+            "correct_unknown": 3,
+            "answered": 10
+        }
+    },
+    "ragas_status": "Failed",
+    "ragas_metrics": {}
+}

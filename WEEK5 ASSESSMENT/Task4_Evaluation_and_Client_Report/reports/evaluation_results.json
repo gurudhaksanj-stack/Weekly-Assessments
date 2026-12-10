@@ -1,0 +1,627 @@
+[
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 1,
+        "question": "What is the recruitment process followed by the company?",
+        "answerable": true,
+        "ground_truth": "The process begins with manpower planning by HR in consultation with Functional Heads and Management. The relevant Functional Head or Line Manager completes an approved Manpower Requisition Form. HR then identifies suitable internal and external recruitment sources, such as internal job postings, media releases, campus recruitment, job portals, consultants and lateral selection.",
+        "answer": "The company follows a structured recruitment process that includes:\n\n1. **Manpower Planning** – HR, in consultation with functional heads and management, identifies future staffing needs.  \n2. **Requisitioning** – The line manager completes a Manpower Requisition Form (MRF) for any full‑time, part‑time, temporary or casual opening and submits it to HR for approval.  \n3. **Approval** – The MRF must receive all required approvals before recruitment can proceed.  \n4. **Sourcing** – HR selects appropriate recruitment sources (internal job postings, media releases, campus recruitment, job portals, consultants, lateral selection, etc.) to attract candidates.  \n5. **Recruitment** – The process covers hiring on permanent or temporary rolls and converting contractual/temporary staff to permanent positions.  \n6. **Re‑employment & Internal Deployment** – Former employees and internal staff moving from contractual to permanent roles require prior approval from the approving authority.",
+        "contexts": [
+            "e or any other near relations) - already in the employment of the SHARE INDIA GROUP or any of its subsidiary. • An individual who was employed by the Company previously would be considered for employment again only with the prior approval of the approving authority. • The prior approval of the approving authority must be sought for any internal employee’s deployment on permanent roll from contractual staffing. II. RECRUITMENT PROCESS I. Manpower Planning It is the process of systematically asses",
+            "s: Across all level and employment type The HR identifies the various recruitment sources for getting needed employees on board / contractual as per the manpower planning. The sources can be both internal or external viz. internal job posting, media releases, campus recruitment, job portals, recruitment through consultants, lateral selection etc. Note: This process shall be charted to recruit any new hiring on permanent roll, on temporary roll or from contractual/ temporary roll to permanent rol",
+            "future demands. Authority The manpower planning is a strategic process done by the HR Department in consultation with the Functional Heads and Management. Requisitioning A Manpower Requisition Form (MRF) for employees should be completed by respective Functional Head / Line Manager for all full-time, part-time, temporary and casual position openings and sent to the HR Department and should take all the requisite approval as per MRF. Policy Section - 1 Title Recruitment & Employment Policy",
+            "Policy and in the cases not covered by this Policy, his decision shall be final. CONTRACTION: • Company means Share India Securities Ltd. • Work of an employee: The role and responsibilities of an employee • Working environment: The Office environment where the concerned employee is working. • Reporting hierarchies: The organization structure and the hierarchy that is followed in the organization. • Process Note: A document having the action plan for redressal of the employee’s grievance. • Gri",
+            "Information about Recruitment Policy."
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the recruitment process followed by the company?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 2,
+        "question": "What is manpower planning?",
+        "answerable": true,
+        "ground_truth": "Manpower planning is the systematic assessment and forecasting of future employee demand and supply, and the deployment of skills in line with the approved business plan. HR carries it out in consultation with Functional Heads and Management.",
+        "answer": "Manpower planning is the systematic assessment and forecasting of future employee demand and supply, and the deployment of their skills to meet the organization’s strategic objectives, carried out by the HR Department in consultation with functional heads and management.",
+        "contexts": [
+            "Planning It is the process of systematically assessing and forecasting the future demand and supply for employees and the deployment of their skills within the strategic objectives of the organization based on the approved business plan for the unit. Thus, the first step is to take a 'satellite picture' of the existing workforce profile (numbers, skills, ages, flexibility, gender, experience, forecast capabilities, character, potential, etc.) and future demands. Authority The manpower planning i",
+            "future demands. Authority The manpower planning is a strategic process done by the HR Department in consultation with the Functional Heads and Management. Requisitioning A Manpower Requisition Form (MRF) for employees should be completed by respective Functional Head / Line Manager for all full-time, part-time, temporary and casual position openings and sent to the HR Department and should take all the requisite approval as per MRF. Policy Section - 1 Title Recruitment & Employment Policy",
+            "e or any other near relations) - already in the employment of the SHARE INDIA GROUP or any of its subsidiary. • An individual who was employed by the Company previously would be considered for employment again only with the prior approval of the approving authority. • The prior approval of the approving authority must be sought for any internal employee’s deployment on permanent roll from contractual staffing. II. RECRUITMENT PROCESS I. Manpower Planning It is the process of systematically asses",
+            "s: Across all level and employment type The HR identifies the various recruitment sources for getting needed employees on board / contractual as per the manpower planning. The sources can be both internal or external viz. internal job posting, media releases, campus recruitment, job portals, recruitment through consultants, lateral selection etc. Note: This process shall be charted to recruit any new hiring on permanent roll, on temporary roll or from contractual/ temporary roll to permanent rol",
+            "Recruitment Policy"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is manpower planning?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 3,
+        "question": "Which documents are required during employee joining?",
+        "answerable": true,
+        "ground_truth": "The joining documents listed in the policy include Aadhaar, PAN, three passport-size photographs, educational qualification documents, bank account details, experience or relieving letter where applicable, and last salary proof.",
+        "answer": "**Documents required at joining**\n\n1. Aadhar Card & PAN Card  \n2. Three passport‑size photographs  \n3. Qualification (educational) documents  \n4. Bank account details (self‑attested proof)  \n5. Experience cum relieving letter (if applicable)  \n6. Last salary proof  \n7. Signed resume  \n8. Recommendation letter from the Branch Manager  \n9. Duly completed & signed Employee Information Form  \n10. Self‑attested copies of:  \n   - PAN Card  \n   - Educational proof  \n   - Address proof  \n   - Proof of bank account  \n\nAll must be submitted before or on the employee’s joining date.",
+        "contexts": [
+            "Share India Group | Confidential | © All Rights Reserved The following documents have to be completed and submitted by each employee. 1. Aadhar Card, PAN Card. 2. 3 Passport size photo. 3. Qualification Documents. 4. Bank Accounts Details. 5. Experience cum Relieving letter. (If applicable) 6. Last Salary proof HR may be approached for clarification on what documents would be acceptable to SHARE INDIA GROUP where several options or possibilities exist.",
+            "should be submitted with HR for salary within 3 days of his/her date of joining the organization by the branch manager. • Branch manager to send monthly recommendations regarding employee’s attendance and release of salary. • For Monthly Salary: Candidate to send monthly video to HR regarding confirming his/her continuous employment. Refer the attached “Guidelines for Video upload”. Documents required before appointment: • Signed resume • Recommendation letter from Branch Manager • Duly complet",
+            "endation letter from Branch Manager • Duly completed and signed Employee Information Form • Self-attested copies of PAN Card, educational proof, Address Proof and Proof of Bank Account Policy Section -10 SOPs (Standard Operating Procedures) Title Branch Offices – Manpower hiring & Trading operations",
+            "ESIC is applicable as per the ESIC act. Medical Insurance : Employees are covered under Medical Insurance. This is an umbrella coverage of Rs. 200,000/-. This coverage is only for employee. Submission of details / documents for TDS purposes All the staff members whose salary income is liable for deduction of tax at source (TDS), shall be required to submit the required declaration with accounts department on or before 30th April every year. Further, the cutoff date for submission of relevant pr",
+            "Information about Employee Benefits."
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "Which documents are required during employee joining?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 4,
+        "question": "What are the maternity leave eligibility requirements?",
+        "answerable": true,
+        "ground_truth": "The policy states that a woman employee who has worked at least 80 days in the 12 months preceding the expected delivery date is eligible for up to 26 weeks of maternity benefit, with no more than 8 weeks before the expected delivery date. For an employee with two or more surviving children, the period is 12 weeks, with no more than 6 weeks before the expected date. The policy also specifies written notice and medical proof.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "Share India Group | Confidential | © All Rights Reserved Maternity Leave • As per the Maternity Benefit (Amendment) Act, 2017- Women who have completed 80 days in the 12 months immediately preceding the date of her expected delivery is entitled to maternity leaves for a maximum of 26 weeks of which not more than 8 weeks shall be preceding the expected date of her delivery. • Women having 2 or more surviving children shall be allowed maternity leave of 12 weeks of which not more than 6 weeks shou",
+            "ve of 12 weeks of which not more than 6 weeks should be before the expected date of her delivery. • As per the new Maternity Benefit (Amendment) Act, 2017 (“Amendment Act”), the Maternity leave available to the working women has been increased from 12 weeks to 26 weeks for the first two children. Besides, provisions relating to work from home and crèche facility have been introduced in the Amendment Act. • Male employees are entitled to a leave of 02 days within a week of the date of birth or ad",
+            "ity benefit shall be 26 weeks, that is to say, 13 weeks up to and including the day of her delivery and 13 weeks immediately following that day. Payment of medical bonus. Every woman entitled to maternity benefit under this Act shall also be entitled to receive from her employer a medical bonus of Rupees Twenty-five hundred, if no pre-natal confinement and post- natal care is provided. Leave for miscarriage In case of miscarriage, a woman shall, on production of such proof as may be prescribed,",
+            "f 02 days within a week of the date of birth or adoption of a child. • To be eligible, an employee must have worked for an organization for at least 80 days in the 12 months before the expected delivery or adoption date. The rule also provides associated benefits, such as paying wages during the leave period of 02 days. • Female employee shall give to Share India, in writing, notice of claim for maternity benefit and payment stating the date from which she will be absent from work. • Female empl",
+            "on production of such proof as may be prescribed, be entitled to leave with wages at the rate of maternity benefit for a period of 6 weeks immediately following the day of her miscarriage. Working days and Office timings: The office shall work on all days of the week except Sunday and such other holidays as may be declared well in advance from time to time. The general office timings shall be from 10:00 AM to 06:30 PM from Monday to Friday and from 10:00 AM to 02:30 PM on Saturdays. However, all"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "maternity leave eligibility 80 days 12 months expected delivery 26 weeks 8 weeks two surviving children 12 weeks written notice medical proof",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 5,
+        "question": "What is the paid leave policy during the first six months?",
+        "answerable": true,
+        "ground_truth": "Employees receive one paid leave per calendar month during the first six months and two paid leaves per month thereafter. An employee joining on or after the 10th day of a month is not entitled to paid leave for that first calendar month.",
+        "answer": "One paid leave per calendar month during the first six months of an employee’s tenure. Staff who join on or after the 10th day of a month are not entitled to any paid leave in that first month.",
+        "contexts": [
+            "One) paid leave per calendar month during first 6 months of their tenure and 2 (Two) paid leaves per month thereafter. However, staff members joining the organization on or after 10th day of the calendar month shall not be entitled to any paid leave during first calendar month of their tenure: a) the staff members who have been / shall be grated exemption from attending the office on Saturdays shall be entitled only to 1 (One) casual (without pay) leave per calendar month. Such staff members sha",
+            "departmental head, with the exception of sick leave / emergency situation, which may be intimated verbally and post facto approval sought upon resumption of work. All leaves taken by staff members without proper approval shall be subject to suitable disciplinary action including but not limited to marking of additional half leave for all unapproved leaves. Subject to the conditions as mentioned hereinafter, staff members shall be entitled to 1 (One) paid leave per calendar month during first 6",
+            ") leave per calendar month. Such staff members shall not be entitled to any paid leave; b) the staff members who remain on leave for more than 6 working days in any calendar month shall be entitled only to proportionate paid/casual leaves. The fractions, if any, shall be rounded off to nearest 0.5; c) in case of such staff members who are found to have availed leave for more than 6 consecutive working days, the intervening weekly/office holidays shall also be added to the leave period. 2. Short",
+            "Information about Leave Policy.",
+            "Share India Group | Confidential | © All Rights Reserved BACKGROUND SHARE INDIA GROUP is committed for maximizing the potential, performance and productivity of its employees by bringing clarity on “What is expected out of them.”, “How these expectations have to be met and “What support they need to achieve these expectations”. PURPOSE The purpose of this policy is to establish a system for work clarity, appraise the work done, identify development needs, and document employee’s performance. The"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the paid leave policy during the first six months?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 6,
+        "question": "How should employees mark their attendance?",
+        "answerable": true,
+        "ground_truth": "Employees must mark attendance on the office attendance machine when entering and leaving the office. If an in-time or out-time is not recorded, the attendance-machine data is treated as relevant. For official duty outside the office, attendance is based on confirmation from the concerned departmental head.",
+        "answer": "Employees must mark their attendance using the attendance machine when arriving at and leaving the office.",
+        "contexts": [
+            "to mark their attendance through the attendance machine while coming to and leaving from the office. Even in such case where a Staff Member is found not to have marked his/her in‐time or out‐time through the attendance machine, the data available in the attendance machine shall only be considered as relevant. In case the staff member is outside the office on Official Duty, then the attendance shall be marked on the basis of confirmation received from concerned departmental head.",
+            "om 10:00 AM to 02:30 PM on Saturdays. However, all such staff members who are required to report early or stay till late due to nature of work assigned to them, they shall be required to report at such time as may be stipulated by their departmental head from time to time and remain present for at least 08 hours and 30 minutes from Monday to Friday and at least 04 hours and 30 minutes on Saturdays. All staff members shall be compulsorily required to mark their attendance through the attendance m",
+            "Attendance Policy",
+            "Information about Attendance Policy.",
+            "________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ 5. How would you describe the environment and team dynamics of your group/Business Unit? If necessary, suggest what adjustments you think your manager should m"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "How should employees mark their attendance?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 7,
+        "question": "When is the employee salary credited?",
+        "answerable": true,
+        "ground_truth": "Salary is credited directly to the employee's bank account monthly, no later than the 10th of each month. Salary slips are uploaded to the ESS portal on or after the 15th, once the payroll calendar is locked after statutory compliance.",
+        "answer": "Employee salary is credited to the employee’s bank account not later than the 10th of each month.",
+        "contexts": [
+            "direct credit into the employee’s bank account not later than 10th of each month. Salary slips are uploaded on ESS portal on or after the 15th of each month once payroll calendar is locked after submission of all statutory compliances. Salary Increment Salaries are reviewed and if necessary adjusted according to performance effective on 1st April of each year. Salary increments are awarded after performance review has been conducted and it is entirely at the management’s discretion based on sta",
+            "arance certificate to the employee. Where permitted by applicable laws, Company may withhold the employee’s salary or final salary against the cost of any items that are not returned when required. Company may also take all action deemed appropriate to recover or protect its properties. Final Settlement of Accounts/dues clearance - HR Department prepares the full & final settlement within 45 - 60 days, of the outgoing employee after considering all legitimate dues till last working day in the Co",
+            "52 and Employee Provident Fund Scheme, 1952. Contribution to EPF is as per the Employee Provident Fund Scheme, 1952. Policy Section - 4 Title Salary / Compensation Policy",
+            "employee’s salary, If there would be any discrepancy found at any moment during verification in the case where Child is studying in village school far from Delhi/NCR.",
+            "should be submitted with HR for salary within 3 days of his/her date of joining the organization by the branch manager. • Branch manager to send monthly recommendations regarding employee’s attendance and release of salary. • For Monthly Salary: Candidate to send monthly video to HR regarding confirming his/her continuous employment. Refer the attached “Guidelines for Video upload”. Documents required before appointment: • Signed resume • Recommendation letter from Branch Manager • Duly complet"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "When is the employee salary credited?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 8,
+        "question": "What medical insurance benefits are provided?",
+        "answerable": true,
+        "ground_truth": "The policy describes employee-only medical insurance with umbrella coverage of INR 200,000.",
+        "answer": "Employees receive medical insurance under the ESIC act, providing an umbrella coverage of **Rs. 200,000**. The coverage applies only to the employee.",
+        "contexts": [
+            "asures / Annual Benefits Medical Insurance Section 5: Separation Policy Resignation Termination Notice Period Exit Interview Section 6: Disciplinary Action and Other Code of conduct Section 7: Performance Management Policy Appraisal — Process Flow Section 8: Performance Improvement Plan (PIP) Section 9: Employee Benefits Section 9-A: IT & Communication Policy Business Travel Policy Section 10: SOP’s (Standard Operating Procedures) Trading Operations — Branch Offices Section 11: Human Rights Poli",
+            "ESIC is applicable as per the ESIC act. Medical Insurance : Employees are covered under Medical Insurance. This is an umbrella coverage of Rs. 200,000/-. This coverage is only for employee. Submission of details / documents for TDS purposes All the staff members whose salary income is liable for deduction of tax at source (TDS), shall be required to submit the required declaration with accounts department on or before 30th April every year. Further, the cutoff date for submission of relevant pr",
+            "pensation Policy Salary Administration Social Security Measures / Annual Benefits Medical Insurance Section 5: Separation Policy Resignation Termination Notice Period Exit Interview Section 6: Disciplinary Action and Other Code of conduct Section 7: Performance Management Policy Appraisal – Process Flow Section 8: Performance Improvement Plan (PIP) Section 9: Employee Benefits Section 9-A: IT & Communication Policy Section 9-B: Child Tuition Fee Section 9-C: Loan Policy Section 9-D: Business Tra",
+            "Employee Benefits",
+            "CONTENTS - HR Policy Manual Topic Introduction Organization Profile Section 1: Recruiting & Employment Policy Screening, Selection & Offer of Employment Employment Agreement, Joining Formalities & Orientation Section 2: Relocation Policy / Transfer Policy Section 3: Attendance, Working Hours & Leave Policy Working Hours & Attendance Rule Leave Policy Maternity Policy Section 4: Salary / Compensation Policy Salary Administration Social Security Measures / Annual Benefits Medical Insurance Section"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf",
+            "scanned_policy.pdf"
+        ],
+        "retrieval_query": "What medical insurance benefits are provided?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 9,
+        "question": "What is the resignation notice period?",
+        "answerable": true,
+        "ground_truth": "The employee must submit a written resignation to the Line Manager, with a copy to HR, stating the effective date, proposed last working day and reason. The notice period is governed by the employee's appointment letter; the policy says the company reserves the right to change it.",
+        "answer": "The notice period is specified in the employee’s appointment letter.",
+        "contexts": [
+            "s of SHARE INDIA GROUP at the time of separation from the Company. The guidelines and process to be followed for each condition is given below: RESIGNATION A notice of resignation must be given in writing to the Line Manager, and a copy immediately forwarded to the HR Department. It should include the last day of work, the effective date of the resignation and the reason for the resignation. IMPORTANT: • This simply creates a breach of contract if the employee doesn’t give proper notice. The emp",
+            "Share India Group | Confidential | © All Rights Reserved Notice Period Employee has to refer the notice period clause of his/her appointment letter. However, company reserves the right to withdraw / change in notice period clauses from time to time as per requirement and subsequent announcement to employees. Exit Interview Upon receiving the employee’s notice of resignation, an exit interview would be arranged for the employee with the HR Department. This discussion aims at reviewing the reasons",
+            "d candidates. In exceptional cases, a candidate may be allowed an extension for joining if the concerned Line Manager and HR Manager agree. The offer is conditional upon the candidate reporting to work on the specified date and becomes void after the specified date if the candidate does not report to work. VI. Appointment Letter Appointment Letter to be issued after actual joining that will indicate the terms and conditions of employment. The employee should refer to his/her Appointment Letter’s",
+            "or misconduct are not eligible for re-employment in the Company. Process of Termination The employee is notified by the Line Manager about / HR the reasons for termination. A termination letter is issued by the HR department and handed over to the employee by the Line Manager where in the employee is informed that the decision is final and from when the termination will be effective. Employee should fulfill the settlement formalities and get clearance and the Finance department makes full & fina",
+            "nd to be wrong / incorrect, the employment will be terminated for misconduct without giving the benefit of notice period or severance compensation benefits to such employee on separation. V. Offer of Employment After being selected by the Company the successful candidate shall be given Offer Letter to formally offer him/her the job and seek his acceptance along with Resignation copy. The Company usually allows one month for joining to the selected candidates. In exceptional cases, a candidate ma"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "resignation notice period appointment letter written resignation Line Manager HR last working day effective date reason",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 10,
+        "question": "What is the duration of the performance improvement plan?",
+        "answerable": true,
+        "ground_truth": "The performance improvement plan duration is 30 to 90 days.",
+        "answer": "The PIP period is set for **30‑90 days**.",
+        "contexts": [
+            "tle progress or improvement in performance, line manager shall interview the employee to discuss his/her shortcomings and unacceptable performance. Based on the findings during the follow-up review, the line manager may recommend that one of the following actions be taken after discussion with HR: Policy Section - 8 Title PIP Policy (Performance Improvement Plan)",
+            "Share India Group | Confidential | © All Rights Reserved 1. Purpose: This policy is to provide an opportunity to those employees whose performances have been much below expectation, who have not met mutually agreed goals and need immediate improvement and changes to remain eligible to continue their association with us. 2. Process: • Identifying poor performances that need to be put under Performance Improvement Plan (PIP) in consultation with Functional Heads. • Performance Improvement Plan (PI",
+            "nctional Heads. • Performance Improvement Plan (PIP) needs to be discussed with the employee to clarify company expectations during PIP tenure. • Functional Head / Line manager who wish to initiate PIP for a poor performer must first prepare employee’s latest performance and show enough sufficient evidence to indicate poor performance to prove. The attached form must be completed. • HR along with Employee’s direct line manager shall discuss with the employee his/her latest performance to agree a",
+            "the employee his/her latest performance to agree and commit to the expected performance for a period of 30-90 days. • HR shall issue to the employee a copy of the completed PIP Form and submit a copy of the Form to HR. Follow-up Review: Follow-up review on performance shall be conducted from time to time. The intent of this review is to help the employee achieve the set goals and review the results of the stated action plans. HR shall be copied and notified on all follow-up review sessions. Comp",
+            "Share India Group | Confidential | © All Rights Reserved PERFORMANCE IMPROVEMENT PLAN FORM Employee Name:__________ Position:____________ Department:___________ Supervisor Name: __________ Date:___________ PIP Period:________________ Required areas for performance improvement: 1)___________________________________________________________________ 2)___________________________________________________________________ 3)___________________________________________________________________ Timeline to"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the duration of the performance improvement plan?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 11,
+        "question": "What information is available in the employee records?",
+        "answerable": true,
+        "ground_truth": "The employee spreadsheet contains Employee, Department, Salary, Age and Location fields. The handbook also includes a small employee table with Employee, Department and Salary.",
+        "answer": "Employee records contain the following fields:\n\n- Employee name  \n- Department  \n- Salary  \n- Age  \n- Location  \n\n(These are the columns shown in the leave_data.xlsx sheet and the handbook table.)",
+        "contexts": [
+            "Employee | Department | Salary | Age | Location Arun | Sales | 30000 | 25 | Chennai Employee1 | Sales | 30100 | 23 | Chennai Employee2 | IT | 30200 | 24 | Chennai Employee3 | Sales | 30300 | 25 | Chennai Employee4 | IT | 30400 | 26 | Chennai Employee5 | Sales | 30500 | 27 | Chennai Employee6 | IT | 30600 | 28 | Chennai Employee7 | Sales | 30700 | 29 | Chennai Employee8 | IT | 30800 | 30 | Chennai Employee9 | Sales | 30900 | 31 | Chennai Employee10 | IT | 31000 | 22 | Chennai Employee11 | Sales |",
+            "Employee | Department | Salary Arun | Sales | 30000 Ravi | IT | 40000 Priya | HR | 35000",
+            "Share India Group | Confidential | © All Rights Reserved OBJECTIVE Business exigencies may require employees to be transferred from one department to another or from one location to another. Under such circumstances, SHARE INDIA GROUP reserves the right to transfer any employee. The Company will assist the employee in meeting reasonable expenses when they are transferred to a different location within India for Company business. APPLICABILITY This Relocation Policy will be applicable to all empl",
+            "Information about Salary Policy.",
+            "ses will remain confidential. Name: ..................................................................... Position: ..... ............................................................. Location: .................................................................. Department: Date of Joining: ........................................................ Date of Leaving: ....................................................... Reasons for leaving (please tick):  Personal/Family Reasons  Retirement  Care"
+        ],
+        "sources": [
+            "handbook.docx",
+            "leave_data.xlsx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "employee records employee department salary age location spreadsheet fields",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 12,
+        "question": "Which employee information is maintained in the leave records?",
+        "answerable": true,
+        "ground_truth": "The leave spreadsheet contains Employee, Leave_Type, Days and Status fields. The handbook's leave summary also lists leave type, number of days and approval authority.",
+        "answer": "Employee name, leave type, number of days, and approval status.",
+        "contexts": [
+            "Leave Type | Days | Approval Casual Leave | 12 | Manager Sick Leave | 10 | HR",
+            "Employee | Leave_Type | Days | Status Employee1 | Casual Leave | 1 | Approved Employee2 | Sick Leave | 2 | Pending Employee3 | Casual Leave | 3 | Approved Employee4 | Sick Leave | 4 | Pending Employee5 | Casual Leave | 5 | Approved Employee6 | Sick Leave | 1 | Pending Employee7 | Casual Leave | 2 | Approved Employee8 | Sick Leave | 3 | Pending Employee9 | Casual Leave | 4 | Approved Employee10 | Sick Leave | 5 | Pending Employee11 | Casual Leave | 1 | Approved Employee12 | Sick Leave | 2 | Pendi",
+            ") leave per calendar month. Such staff members shall not be entitled to any paid leave; b) the staff members who remain on leave for more than 6 working days in any calendar month shall be entitled only to proportionate paid/casual leaves. The fractions, if any, shall be rounded off to nearest 0.5; c) in case of such staff members who are found to have availed leave for more than 6 consecutive working days, the intervening weekly/office holidays shall also be added to the leave period. 2. Short",
+            "ombined with Maternity Leave. • Accumulation or Encashment of Maternity leave is not permissible • For the purpose of Maternity or Miscarriage / Medical termination of Pregnancy intervening weekends / holidays will be calculated as leave days. Policy Section - 3 Title Maternity Benefit",
+            "also not be as marked half day; c) Staff member who is found to have left the office for any reason whatsoever before serving at least 2 hours, shall be marked as absent for that day."
+        ],
+        "sources": [
+            "handbook.docx",
+            "leave_data.xlsx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "leave records employee leave type days status spreadsheet fields",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 13,
+        "question": "What is the company's policy for employees working on Mars?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Policy and in the cases not covered by this Policy, his decision shall be final. CONTRACTION: • Company means Share India Securities Ltd. • Work of an employee: The role and responsibilities of an employee • Working environment: The Office environment where the concerned employee is working. • Reporting hierarchies: The organization structure and the hierarchy that is followed in the organization. • Process Note: A document having the action plan for redressal of the employee’s grievance. • Gri",
+            "n. Further, suitable disciplinary action shall also be initiated against the complainant, if the complaint is found to be false. Restrictions w.r.t. trading on Stock / Commodity Exchanges As the Company expects its employees to devote their full and undivided attention exclusively to the business of the Company, employees are completely prohibited from trading on any Stock / Commodity Exchange (except transactions relating only to IPOs / Public Offers) either on their own behalf or on behalf of",
+            "Share India Group | Confidential | © All Rights Reserved BACKGROUND SHARE INDIA GROUP is committed for maximizing the potential, performance and productivity of its employees by bringing clarity on “What is expected out of them.”, “How these expectations have to be met and “What support they need to achieve these expectations”. PURPOSE The purpose of this policy is to establish a system for work clarity, appraise the work done, identify development needs, and document employee’s performance. The",
+            "Information about Salary Policy."
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's policy for employees working on Mars?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 14,
+        "question": "What is the company's cryptocurrency bonus policy?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Share India Group | Confidential | © All Rights Reserved The Company’s compensation and benefits policy and systems have been developed with the aim to maintain a reasonable level of pay and benefits that are competitive with the average compensation of employers offering similar employment and competing in the industry and which is aligned with Company’s business strategy and culture. SALARY ADMINISTRATION Pay Period Salaries are paid monthly by direct credit into the employee’s bank account no",
+            "Share India Group | Confidential | © All Rights Reserved BACKGROUND SHARE INDIA GROUP is committed for maximizing the potential, performance and productivity of its employees by bringing clarity on “What is expected out of them.”, “How these expectations have to be met and “What support they need to achieve these expectations”. PURPOSE The purpose of this policy is to establish a system for work clarity, appraise the work done, identify development needs, and document employee’s performance. The",
+            "Salary Policy",
+            "rs shall be granted advance more than twice in any financial year. g) The amount of Overtime, Bonus and Leave encashment etc. shall be fully adjusted against balance advance amount, if any. Policy Section – 9-C Title Loan / Advance Policy"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's cryptocurrency bonus policy?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config A - Hybrid Search",
+        "id": 15,
+        "question": "What is the company's policy for underwater office working?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "Policy and in the cases not covered by this Policy, his decision shall be final. CONTRACTION: • Company means Share India Securities Ltd. • Work of an employee: The role and responsibilities of an employee • Working environment: The Office environment where the concerned employee is working. • Reporting hierarchies: The organization structure and the hierarchy that is followed in the organization. • Process Note: A document having the action plan for redressal of the employee’s grievance. • Gri",
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Share India Group | Confidential | © All Rights Reserved BACKGROUND SHARE INDIA GROUP is committed for maximizing the potential, performance and productivity of its employees by bringing clarity on “What is expected out of them.”, “How these expectations have to be met and “What support they need to achieve these expectations”. PURPOSE The purpose of this policy is to establish a system for work clarity, appraise the work done, identify development needs, and document employee’s performance. The",
+            "Information about Salary Policy.",
+            "on production of such proof as may be prescribed, be entitled to leave with wages at the rate of maternity benefit for a period of 6 weeks immediately following the day of her miscarriage. Working days and Office timings: The office shall work on all days of the week except Sunday and such other holidays as may be declared well in advance from time to time. The general office timings shall be from 10:00 AM to 06:30 PM from Monday to Friday and from 10:00 AM to 02:30 PM on Saturdays. However, all"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's policy for underwater office working?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 1,
+        "question": "What is the recruitment process followed by the company?",
+        "answerable": true,
+        "ground_truth": "The process begins with manpower planning by HR in consultation with Functional Heads and Management. The relevant Functional Head or Line Manager completes an approved Manpower Requisition Form. HR then identifies suitable internal and external recruitment sources, such as internal job postings, media releases, campus recruitment, job portals, consultants and lateral selection.",
+        "answer": "**Recruitment process**\n\n1. **Manpower planning** – HR, in consultation with functional heads and management, plans staffing needs.  \n2. **Requisition** – The functional head/line manager completes a Manpower Requisition Form (MRF) for every opening (full‑time, part‑time, temporary, casual) and submits it to HR.  \n3. **Approval** – The MRF is routed for all required approvals.  \n4. **Sourcing** – HR identifies recruitment sources (internal postings, media releases, campus recruitment, job portals, consultants, lateral selection, etc.) and coordinates with the user department.  \n5. **Hiring** – Recruitment is a joint effort of the user department and HR.  \n6. **Special approvals** – Any appointment involving a relative of an existing employee, a former employee, or an internal move from contractual to permanent roll must receive prior approval from the approving authority.  \n7. **Scope** – The process covers hiring for permanent, temporary, or contractual‑to‑permanent roles.",
+        "contexts": [
+            "e or any other near relations) - already in the employment of the SHARE INDIA GROUP or any of its subsidiary. • An individual who was employed by the Company previously would be considered for employment again only with the prior approval of the approving authority. • The prior approval of the approving authority must be sought for any internal employee’s deployment on permanent roll from contractual staffing. II. RECRUITMENT PROCESS I. Manpower Planning It is the process of systematically asses",
+            "Share India Group | Confidential | © All Rights Reserved I. GUIDELINES • Recruitment is the joint effort of user department and the HR Department to identify and secure the best possible candidate for a particular position in that department. • The approval from the approving authority must be sought prior to the appointment of an individual who has a relative (brother, sister, wife, husband, son, daughter, first cousins - mothers and fathers side or any other near relations) - already in the em",
+            "s: Across all level and employment type The HR identifies the various recruitment sources for getting needed employees on board / contractual as per the manpower planning. The sources can be both internal or external viz. internal job posting, media releases, campus recruitment, job portals, recruitment through consultants, lateral selection etc. Note: This process shall be charted to recruit any new hiring on permanent roll, on temporary roll or from contractual/ temporary roll to permanent rol",
+            "Recruitment Policy",
+            "future demands. Authority The manpower planning is a strategic process done by the HR Department in consultation with the Functional Heads and Management. Requisitioning A Manpower Requisition Form (MRF) for employees should be completed by respective Functional Head / Line Manager for all full-time, part-time, temporary and casual position openings and sent to the HR Department and should take all the requisite approval as per MRF. Policy Section - 1 Title Recruitment & Employment Policy"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the recruitment process followed by the company?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 2,
+        "question": "What is manpower planning?",
+        "answerable": true,
+        "ground_truth": "Manpower planning is the systematic assessment and forecasting of future employee demand and supply, and the deployment of skills in line with the approved business plan. HR carries it out in consultation with Functional Heads and Management.",
+        "answer": "Manpower planning is a strategic process carried out by the HR Department in consultation with Functional Heads and Management. It systematically assesses and forecasts the future demand and supply of employees, aligning the deployment of their skills with the organization’s strategic objectives.",
+        "contexts": [
+            "future demands. Authority The manpower planning is a strategic process done by the HR Department in consultation with the Functional Heads and Management. Requisitioning A Manpower Requisition Form (MRF) for employees should be completed by respective Functional Head / Line Manager for all full-time, part-time, temporary and casual position openings and sent to the HR Department and should take all the requisite approval as per MRF. Policy Section - 1 Title Recruitment & Employment Policy",
+            "Planning It is the process of systematically assessing and forecasting the future demand and supply for employees and the deployment of their skills within the strategic objectives of the organization based on the approved business plan for the unit. Thus, the first step is to take a 'satellite picture' of the existing workforce profile (numbers, skills, ages, flexibility, gender, experience, forecast capabilities, character, potential, etc.) and future demands. Authority The manpower planning i",
+            "e or any other near relations) - already in the employment of the SHARE INDIA GROUP or any of its subsidiary. • An individual who was employed by the Company previously would be considered for employment again only with the prior approval of the approving authority. • The prior approval of the approving authority must be sought for any internal employee’s deployment on permanent roll from contractual staffing. II. RECRUITMENT PROCESS I. Manpower Planning It is the process of systematically asses",
+            "s: Across all level and employment type The HR identifies the various recruitment sources for getting needed employees on board / contractual as per the manpower planning. The sources can be both internal or external viz. internal job posting, media releases, campus recruitment, job portals, recruitment through consultants, lateral selection etc. Note: This process shall be charted to recruit any new hiring on permanent roll, on temporary roll or from contractual/ temporary roll to permanent rol",
+            "endation letter from Branch Manager • Duly completed and signed Employee Information Form • Self-attested copies of PAN Card, educational proof, Address Proof and Proof of Bank Account Policy Section -10 SOPs (Standard Operating Procedures) Title Branch Offices – Manpower hiring & Trading operations"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is manpower planning?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 3,
+        "question": "Which documents are required during employee joining?",
+        "answerable": true,
+        "ground_truth": "The joining documents listed in the policy include Aadhaar, PAN, three passport-size photographs, educational qualification documents, bank account details, experience or relieving letter where applicable, and last salary proof.",
+        "answer": "**Documents required at joining**\n\n| Item | Details |\n|------|---------|\n| Signed resume | Must be submitted with HR. |\n| Recommendation letter | From the branch manager. |\n| Employee Information Form | Completed and signed. |\n| Self‑attested copies of: | • PAN card<br>• Aadhar card<br>• Educational proof (degree/certificates)<br>• Address proof<br>• Proof of bank account |\n| 3 passport‑size photographs | |\n| Qualification documents | Degrees, diplomas, etc. |\n| Experience cum relieving letter | If applicable. |\n| Last salary proof | If applicable. |\n\nThese documents are the ones specified in the policy for the employee’s joining formalities.",
+        "contexts": [
+            "should be submitted with HR for salary within 3 days of his/her date of joining the organization by the branch manager. • Branch manager to send monthly recommendations regarding employee’s attendance and release of salary. • For Monthly Salary: Candidate to send monthly video to HR regarding confirming his/her continuous employment. Refer the attached “Guidelines for Video upload”. Documents required before appointment: • Signed resume • Recommendation letter from Branch Manager • Duly complet",
+            "Share India Group | Confidential | © All Rights Reserved The following documents have to be completed and submitted by each employee. 1. Aadhar Card, PAN Card. 2. 3 Passport size photo. 3. Qualification Documents. 4. Bank Accounts Details. 5. Experience cum Relieving letter. (If applicable) 6. Last Salary proof HR may be approached for clarification on what documents would be acceptable to SHARE INDIA GROUP where several options or possibilities exist.",
+            "ESIC is applicable as per the ESIC act. Medical Insurance : Employees are covered under Medical Insurance. This is an umbrella coverage of Rs. 200,000/-. This coverage is only for employee. Submission of details / documents for TDS purposes All the staff members whose salary income is liable for deduction of tax at source (TDS), shall be required to submit the required declaration with accounts department on or before 30th April every year. Further, the cutoff date for submission of relevant pr",
+            "endation letter from Branch Manager • Duly completed and signed Employee Information Form • Self-attested copies of PAN Card, educational proof, Address Proof and Proof of Bank Account Policy Section -10 SOPs (Standard Operating Procedures) Title Branch Offices – Manpower hiring & Trading operations",
+            "CONTENTS - HR Policy Manual Topic Introduction Organization Profile Section 1: Recruiting & Employment Policy Screening, Selection & Offer of Employment Employment Agreement, Joining Formalities & Orientation Section 2: Relocation Policy / Transfer Policy Section 3: Attendance, Working Hours & Leave Policy Working Hours & Attendance Rule Leave Policy Maternity Policy Section 4: Salary / Compensation Policy Salary Administration Social Security Measures / Annual Benefits Medical Insurance Section"
+        ],
+        "sources": [
+            "policy.pdf",
+            "scanned_policy.pdf"
+        ],
+        "retrieval_query": "Which documents are required during employee joining?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 4,
+        "question": "What are the maternity leave eligibility requirements?",
+        "answerable": true,
+        "ground_truth": "The policy states that a woman employee who has worked at least 80 days in the 12 months preceding the expected delivery date is eligible for up to 26 weeks of maternity benefit, with no more than 8 weeks before the expected delivery date. For an employee with two or more surviving children, the period is 12 weeks, with no more than 6 weeks before the expected date. The policy also specifies written notice and medical proof.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "Share India Group | Confidential | © All Rights Reserved Maternity Leave • As per the Maternity Benefit (Amendment) Act, 2017- Women who have completed 80 days in the 12 months immediately preceding the date of her expected delivery is entitled to maternity leaves for a maximum of 26 weeks of which not more than 8 weeks shall be preceding the expected date of her delivery. • Women having 2 or more surviving children shall be allowed maternity leave of 12 weeks of which not more than 6 weeks shou",
+            "f 02 days within a week of the date of birth or adoption of a child. • To be eligible, an employee must have worked for an organization for at least 80 days in the 12 months before the expected delivery or adoption date. The rule also provides associated benefits, such as paying wages during the leave period of 02 days. • Female employee shall give to Share India, in writing, notice of claim for maternity benefit and payment stating the date from which she will be absent from work. • Female empl",
+            "ve of 12 weeks of which not more than 6 weeks should be before the expected date of her delivery. • As per the new Maternity Benefit (Amendment) Act, 2017 (“Amendment Act”), the Maternity leave available to the working women has been increased from 12 weeks to 26 weeks for the first two children. Besides, provisions relating to work from home and crèche facility have been introduced in the Amendment Act. • Male employees are entitled to a leave of 02 days within a week of the date of birth or ad",
+            "ombined with Maternity Leave. • Accumulation or Encashment of Maternity leave is not permissible • For the purpose of Maternity or Miscarriage / Medical termination of Pregnancy intervening weekends / holidays will be calculated as leave days. Policy Section - 3 Title Maternity Benefit",
+            "which she will be absent from work. • Female employee must provide to Share India, proof of child birth issued by the registered medical practitioner, in order to claim maternity benefit payment. • If such employee resigns from employment during Maternity Leave without resuming on duty, the benefit shall be extended only up to the last day of the employment with the Company. • In case of illness arising out of pregnancy, Privilege Leave can be combined with Maternity Leave. • Accumulation or En"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "maternity leave eligibility 80 days 12 months expected delivery 26 weeks 8 weeks two surviving children 12 weeks written notice medical proof",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 5,
+        "question": "What is the paid leave policy during the first six months?",
+        "answerable": true,
+        "ground_truth": "Employees receive one paid leave per calendar month during the first six months and two paid leaves per month thereafter. An employee joining on or after the 10th day of a month is not entitled to paid leave for that first calendar month.",
+        "answer": "One paid leave per calendar month during the first six months of tenure. Staff who join on or after the 10th day of a month are not entitled to any paid leave in that first month.",
+        "contexts": [
+            "One) paid leave per calendar month during first 6 months of their tenure and 2 (Two) paid leaves per month thereafter. However, staff members joining the organization on or after 10th day of the calendar month shall not be entitled to any paid leave during first calendar month of their tenure: a) the staff members who have been / shall be grated exemption from attending the office on Saturdays shall be entitled only to 1 (One) casual (without pay) leave per calendar month. Such staff members sha",
+            "departmental head, with the exception of sick leave / emergency situation, which may be intimated verbally and post facto approval sought upon resumption of work. All leaves taken by staff members without proper approval shall be subject to suitable disciplinary action including but not limited to marking of additional half leave for all unapproved leaves. Subject to the conditions as mentioned hereinafter, staff members shall be entitled to 1 (One) paid leave per calendar month during first 6",
+            ") leave per calendar month. Such staff members shall not be entitled to any paid leave; b) the staff members who remain on leave for more than 6 working days in any calendar month shall be entitled only to proportionate paid/casual leaves. The fractions, if any, shall be rounded off to nearest 0.5; c) in case of such staff members who are found to have availed leave for more than 6 consecutive working days, the intervening weekly/office holidays shall also be added to the leave period. 2. Short",
+            "Leave Policy",
+            "Information about Leave Policy."
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the paid leave policy during the first six months?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 6,
+        "question": "How should employees mark their attendance?",
+        "answerable": true,
+        "ground_truth": "Employees must mark attendance on the office attendance machine when entering and leaving the office. If an in-time or out-time is not recorded, the attendance-machine data is treated as relevant. For official duty outside the office, attendance is based on confirmation from the concerned departmental head.",
+        "answer": "Employees must record their attendance by using the attendance machine when they arrive at and leave the office. If a staff member is on official duty, attendance should be marked based on confirmation from the relevant departmental head.",
+        "contexts": [
+            "to mark their attendance through the attendance machine while coming to and leaving from the office. Even in such case where a Staff Member is found not to have marked his/her in‐time or out‐time through the attendance machine, the data available in the attendance machine shall only be considered as relevant. In case the staff member is outside the office on Official Duty, then the attendance shall be marked on the basis of confirmation received from concerned departmental head.",
+            "om 10:00 AM to 02:30 PM on Saturdays. However, all such staff members who are required to report early or stay till late due to nature of work assigned to them, they shall be required to report at such time as may be stipulated by their departmental head from time to time and remain present for at least 08 hours and 30 minutes from Monday to Friday and at least 04 hours and 30 minutes on Saturdays. All staff members shall be compulsorily required to mark their attendance through the attendance m",
+            "Attendance Policy",
+            "also not be as marked half day; c) Staff member who is found to have left the office for any reason whatsoever before serving at least 2 hours, shall be marked as absent for that day.",
+            "Information about Attendance Policy."
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "How should employees mark their attendance?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 7,
+        "question": "When is the employee salary credited?",
+        "answerable": true,
+        "ground_truth": "Salary is credited directly to the employee's bank account monthly, no later than the 10th of each month. Salary slips are uploaded to the ESS portal on or after the 15th, once the payroll calendar is locked after statutory compliance.",
+        "answer": "Salary is credited directly into the employee’s bank account not later than the 10th of each month.",
+        "contexts": [
+            "direct credit into the employee’s bank account not later than 10th of each month. Salary slips are uploaded on ESS portal on or after the 15th of each month once payroll calendar is locked after submission of all statutory compliances. Salary Increment Salaries are reviewed and if necessary adjusted according to performance effective on 1st April of each year. Salary increments are awarded after performance review has been conducted and it is entirely at the management’s discretion based on sta",
+            "employee’s salary, If there would be any discrepancy found at any moment during verification in the case where Child is studying in village school far from Delhi/NCR.",
+            "arance certificate to the employee. Where permitted by applicable laws, Company may withhold the employee’s salary or final salary against the cost of any items that are not returned when required. Company may also take all action deemed appropriate to recover or protect its properties. Final Settlement of Accounts/dues clearance - HR Department prepares the full & final settlement within 45 - 60 days, of the outgoing employee after considering all legitimate dues till last working day in the Co",
+            "should be submitted with HR for salary within 3 days of his/her date of joining the organization by the branch manager. • Branch manager to send monthly recommendations regarding employee’s attendance and release of salary. • For Monthly Salary: Candidate to send monthly video to HR regarding confirming his/her continuous employment. Refer the attached “Guidelines for Video upload”. Documents required before appointment: • Signed resume • Recommendation letter from Branch Manager • Duly complet",
+            "52 and Employee Provident Fund Scheme, 1952. Contribution to EPF is as per the Employee Provident Fund Scheme, 1952. Policy Section - 4 Title Salary / Compensation Policy"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "When is the employee salary credited?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 8,
+        "question": "What medical insurance benefits are provided?",
+        "answerable": true,
+        "ground_truth": "The policy describes employee-only medical insurance with umbrella coverage of INR 200,000.",
+        "answer": "Medical insurance is provided under the ESIC scheme. Employees receive an umbrella coverage of **Rs. 200,000** (only for the employee).",
+        "contexts": [
+            "asures / Annual Benefits Medical Insurance Section 5: Separation Policy Resignation Termination Notice Period Exit Interview Section 6: Disciplinary Action and Other Code of conduct Section 7: Performance Management Policy Appraisal — Process Flow Section 8: Performance Improvement Plan (PIP) Section 9: Employee Benefits Section 9-A: IT & Communication Policy Business Travel Policy Section 10: SOP’s (Standard Operating Procedures) Trading Operations — Branch Offices Section 11: Human Rights Poli",
+            "ESIC is applicable as per the ESIC act. Medical Insurance : Employees are covered under Medical Insurance. This is an umbrella coverage of Rs. 200,000/-. This coverage is only for employee. Submission of details / documents for TDS purposes All the staff members whose salary income is liable for deduction of tax at source (TDS), shall be required to submit the required declaration with accounts department on or before 30th April every year. Further, the cutoff date for submission of relevant pr",
+            "ity benefit shall be 26 weeks, that is to say, 13 weeks up to and including the day of her delivery and 13 weeks immediately following that day. Payment of medical bonus. Every woman entitled to maternity benefit under this Act shall also be entitled to receive from her employer a medical bonus of Rupees Twenty-five hundred, if no pre-natal confinement and post- natal care is provided. Leave for miscarriage In case of miscarriage, a woman shall, on production of such proof as may be prescribed,",
+            "pensation Policy Salary Administration Social Security Measures / Annual Benefits Medical Insurance Section 5: Separation Policy Resignation Termination Notice Period Exit Interview Section 6: Disciplinary Action and Other Code of conduct Section 7: Performance Management Policy Appraisal – Process Flow Section 8: Performance Improvement Plan (PIP) Section 9: Employee Benefits Section 9-A: IT & Communication Policy Section 9-B: Child Tuition Fee Section 9-C: Loan Policy Section 9-D: Business Tra",
+            "Employee Benefits"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf",
+            "scanned_policy.pdf"
+        ],
+        "retrieval_query": "What medical insurance benefits are provided?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 9,
+        "question": "What is the resignation notice period?",
+        "answerable": true,
+        "ground_truth": "The employee must submit a written resignation to the Line Manager, with a copy to HR, stating the effective date, proposed last working day and reason. The notice period is governed by the employee's appointment letter; the policy says the company reserves the right to change it.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "Share India Group | Confidential | © All Rights Reserved Notice Period Employee has to refer the notice period clause of his/her appointment letter. However, company reserves the right to withdraw / change in notice period clauses from time to time as per requirement and subsequent announcement to employees. Exit Interview Upon receiving the employee’s notice of resignation, an exit interview would be arranged for the employee with the HR Department. This discussion aims at reviewing the reasons",
+            "s of SHARE INDIA GROUP at the time of separation from the Company. The guidelines and process to be followed for each condition is given below: RESIGNATION A notice of resignation must be given in writing to the Line Manager, and a copy immediately forwarded to the HR Department. It should include the last day of work, the effective date of the resignation and the reason for the resignation. IMPORTANT: • This simply creates a breach of contract if the employee doesn’t give proper notice. The emp",
+            "nd to be wrong / incorrect, the employment will be terminated for misconduct without giving the benefit of notice period or severance compensation benefits to such employee on separation. V. Offer of Employment After being selected by the Company the successful candidate shall be given Offer Letter to formally offer him/her the job and seek his acceptance along with Resignation copy. The Company usually allows one month for joining to the selected candidates. In exceptional cases, a candidate ma",
+            "f the employee doesn’t give proper notice. The employer can decide whether to accept that breach and waive compliance with the notice period or it can hold the employee to the notice period. All it means is that the employee must work out the full notice required and if he/she does not, the employer can claim for damages. • If employee resigns without giving notice as per terms of the employment contract, he/she is in breach of contract and employer does not have to pay notice pay in such a situ",
+            "ent. This discussion aims at reviewing the reasons for resignation and to outline the appropriate exit arrangement. If the resignation is confirmed the employee would need to sign on the completed exit interview form. RETIREMENT Retirement date The official retirement age at SHARE INDIA GROUP is 70 years. The employee will be informed about his retirement date at least 1 month in advance by the HR. The retirement day will be the last working day of the month in which the employee turns 70. TERMI"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "resignation notice period appointment letter written resignation Line Manager HR last working day effective date reason",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 10,
+        "question": "What is the duration of the performance improvement plan?",
+        "answerable": true,
+        "ground_truth": "The performance improvement plan duration is 30 to 90 days.",
+        "answer": "The PIP lasts for a period of 30‑90 days.",
+        "contexts": [
+            "nd notified on all follow-up review sessions. Completion of PIP Upon completion of the 30-90 days’ period, if the employee has shown satisfactory improvements in performance, the line manager shall call upon the employee to talk about closing of the case. HR shall be informed that the PIP program is to be discontinued for the employee. If, after the follow-up and review sessions within the 30-90 days’ period, the employee fails to show any or little progress or improvement in performance, line m",
+            "nctional Heads. • Performance Improvement Plan (PIP) needs to be discussed with the employee to clarify company expectations during PIP tenure. • Functional Head / Line manager who wish to initiate PIP for a poor performer must first prepare employee’s latest performance and show enough sufficient evidence to indicate poor performance to prove. The attached form must be completed. • HR along with Employee’s direct line manager shall discuss with the employee his/her latest performance to agree a",
+            "the employee his/her latest performance to agree and commit to the expected performance for a period of 30-90 days. • HR shall issue to the employee a copy of the completed PIP Form and submit a copy of the Form to HR. Follow-up Review: Follow-up review on performance shall be conducted from time to time. The intent of this review is to help the employee achieve the set goals and review the results of the stated action plans. HR shall be copied and notified on all follow-up review sessions. Comp",
+            "Share India Group | Confidential | © All Rights Reserved PERFORMANCE IMPROVEMENT PLAN FORM Employee Name:__________ Position:____________ Department:___________ Supervisor Name: __________ Date:___________ PIP Period:________________ Required areas for performance improvement: 1)___________________________________________________________________ 2)___________________________________________________________________ 3)___________________________________________________________________ Timeline to",
+            "tle progress or improvement in performance, line manager shall interview the employee to discuss his/her shortcomings and unacceptable performance. Based on the findings during the follow-up review, the line manager may recommend that one of the following actions be taken after discussion with HR: Policy Section - 8 Title PIP Policy (Performance Improvement Plan)"
+        ],
+        "sources": [
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the duration of the performance improvement plan?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 11,
+        "question": "What information is available in the employee records?",
+        "answerable": true,
+        "ground_truth": "The employee spreadsheet contains Employee, Department, Salary, Age and Location fields. The handbook also includes a small employee table with Employee, Department and Salary.",
+        "answer": "Employee records contain:\n\n- **Personal details** – Name, position, location, department, date of joining, date of leaving.  \n- **Exit information** – Reason for leaving (personal/family, retirement, care, etc.).  \n- **Compensation** – Salary (e.g., Arun $30,000, Ravi $40,000, Priya $35,000) and any benefits.  \n- **Final settlement** – HR prepares a full settlement within 45‑60 days, after deducting any legitimate dues or costs for unreturned items.",
+        "contexts": [
+            "Information about Employee Benefits.",
+            "arance certificate to the employee. Where permitted by applicable laws, Company may withhold the employee’s salary or final salary against the cost of any items that are not returned when required. Company may also take all action deemed appropriate to recover or protect its properties. Final Settlement of Accounts/dues clearance - HR Department prepares the full & final settlement within 45 - 60 days, of the outgoing employee after considering all legitimate dues till last working day in the Co",
+            "Information about Salary Policy.",
+            "Employee | Department | Salary Arun | Sales | 30000 Ravi | IT | 40000 Priya | HR | 35000",
+            "ses will remain confidential. Name: ..................................................................... Position: ..... ............................................................. Location: .................................................................. Department: Date of Joining: ........................................................ Date of Leaving: ....................................................... Reasons for leaving (please tick):  Personal/Family Reasons  Retirement  Care"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "employee records employee department salary age location spreadsheet fields",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 12,
+        "question": "Which employee information is maintained in the leave records?",
+        "answerable": true,
+        "ground_truth": "The leave spreadsheet contains Employee, Leave_Type, Days and Status fields. The handbook's leave summary also lists leave type, number of days and approval authority.",
+        "answer": "Employee name/ID, leave type, number of days taken, and the approval status (Approved/​Pending).",
+        "contexts": [
+            "Employee | Leave_Type | Days | Status Employee1 | Casual Leave | 1 | Approved Employee2 | Sick Leave | 2 | Pending Employee3 | Casual Leave | 3 | Approved Employee4 | Sick Leave | 4 | Pending Employee5 | Casual Leave | 5 | Approved Employee6 | Sick Leave | 1 | Pending Employee7 | Casual Leave | 2 | Approved Employee8 | Sick Leave | 3 | Pending Employee9 | Casual Leave | 4 | Approved Employee10 | Sick Leave | 5 | Pending Employee11 | Casual Leave | 1 | Approved Employee12 | Sick Leave | 2 | Pendi",
+            "e147 | Casual Leave | 2 | Approved Employee148 | Sick Leave | 3 | Pending Employee149 | Casual Leave | 4 | Approved Employee150 | Sick Leave | 5 | Pending Employee151 | Casual Leave | 1 | Approved Employee152 | Sick Leave | 2 | Pending Employee153 | Casual Leave | 3 | Approved Employee154 | Sick Leave | 4 | Pending Employee155 | Casual Leave | 5 | Approved Employee156 | Sick Leave | 1 | Pending Employee157 | Casual Leave | 2 | Approved Employee158 | Sick Leave | 3 | Pending Employee159 | Casual",
+            "also not be as marked half day; c) Staff member who is found to have left the office for any reason whatsoever before serving at least 2 hours, shall be marked as absent for that day.",
+            "Share India Group | Confidential | © All Rights Reserved Leaves, Short Leave and Overtime 1. Leaves Leave, other than sick leave, cannot be claimed by any staff members as a matter of right. Discretion is reserved with the concerned departmental head empowered to sanction leave, to refuse or revoke leave at any time, depending on exigencies of the company’s work. All leave must be applied for at least 1 working day prior for approval to concerned departmental head, with the exception of sick lea",
+            ") leave per calendar month. Such staff members shall not be entitled to any paid leave; b) the staff members who remain on leave for more than 6 working days in any calendar month shall be entitled only to proportionate paid/casual leaves. The fractions, if any, shall be rounded off to nearest 0.5; c) in case of such staff members who are found to have availed leave for more than 6 consecutive working days, the intervening weekly/office holidays shall also be added to the leave period. 2. Short"
+        ],
+        "sources": [
+            "leave_data.xlsx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "leave records employee leave type days status spreadsheet fields",
+        "retrieval_fix_applied": true
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 13,
+        "question": "What is the company's policy for employees working on Mars?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Policy and in the cases not covered by this Policy, his decision shall be final. CONTRACTION: • Company means Share India Securities Ltd. • Work of an employee: The role and responsibilities of an employee • Working environment: The Office environment where the concerned employee is working. • Reporting hierarchies: The organization structure and the hierarchy that is followed in the organization. • Process Note: A document having the action plan for redressal of the employee’s grievance. • Gri",
+            "nt needs, and document employee’s performance. The goals of the process are: • To help ensure that the quality and quantity of work performed by the employees’ best meets Company’s needs. • To identify Training & Development needs of the employees. • To allow for continuous communication between Reporting Manager and Employee about job performance. • To act as one of the important source for providing Input data for taking reward & recognition decisions. APPLICABILITY This policy applies uniform",
+            "Salary Policy",
+            "n. Further, suitable disciplinary action shall also be initiated against the complainant, if the complaint is found to be false. Restrictions w.r.t. trading on Stock / Commodity Exchanges As the Company expects its employees to devote their full and undivided attention exclusively to the business of the Company, employees are completely prohibited from trading on any Stock / Commodity Exchange (except transactions relating only to IPOs / Public Offers) either on their own behalf or on behalf of"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's policy for employees working on Mars?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 14,
+        "question": "What is the company's cryptocurrency bonus policy?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Share India Group | Confidential | © All Rights Reserved The Company’s compensation and benefits policy and systems have been developed with the aim to maintain a reasonable level of pay and benefits that are competitive with the average compensation of employers offering similar employment and competing in the industry and which is aligned with Company’s business strategy and culture. SALARY ADMINISTRATION Pay Period Salaries are paid monthly by direct credit into the employee’s bank account no",
+            "rs shall be granted advance more than twice in any financial year. g) The amount of Overtime, Bonus and Leave encashment etc. shall be fully adjusted against balance advance amount, if any. Policy Section – 9-C Title Loan / Advance Policy",
+            "Salary Policy",
+            "ffers) either on their own behalf or on behalf of their family member/s, relatives and/or friends through the company and/or through any other broking entity without seeking prior consent from the Company’s management. All existing trading accounts in whosoever name being maintained / operated by the Company’s employees, if any, must be disclosed to the Company immediately. Policy Section - 6 Title Disciplinary Action and Other Code of conduct"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's cryptocurrency bonus policy?",
+        "retrieval_fix_applied": false
+    },
+    {
+        "config": "Config B - Hybrid + Reranker",
+        "id": 15,
+        "question": "What is the company's policy for underwater office working?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents.",
+        "answer": "I don't know based on the available documents.",
+        "contexts": [
+            "takeholders that partner us in making our business successful. SCOPE AND APPLICABILITY This policy is applicable to all the people directly or indirectly related to the Company’s businesses which include all the employees of the company working at all the levels and grades, permanents, fixed and temporary, trainees, interns, or any other person associated with the company ( referred as Associates). The policy will also include consultants, vendors, contractors, agents, intermediaries and represe",
+            "Policy and in the cases not covered by this Policy, his decision shall be final. CONTRACTION: • Company means Share India Securities Ltd. • Work of an employee: The role and responsibilities of an employee • Working environment: The Office environment where the concerned employee is working. • Reporting hierarchies: The organization structure and the hierarchy that is followed in the organization. • Process Note: A document having the action plan for redressal of the employee’s grievance. • Gri",
+            "Share India Group | Confidential | © All Rights Reserved OBJECTIVE: Share India Securities Ltd. is committed to providing a productive and conducive work environment where grievances are dealt with and handled with an utmost fair, transparent, unbiased and solution oriented approach. The Objective of this policy is facilitating a work culture where employees can work without any grudges and perform to the best of the capabilities. SCOPE AND APPLICABILITY This policy is applicable to the regular",
+            "Information about Salary Policy.",
+            "Share India Group | Confidential | © All Rights Reserved BACKGROUND SHARE INDIA GROUP is committed for maximizing the potential, performance and productivity of its employees by bringing clarity on “What is expected out of them.”, “How these expectations have to be met and “What support they need to achieve these expectations”. PURPOSE The purpose of this policy is to establish a system for work clarity, appraise the work done, identify development needs, and document employee’s performance. The"
+        ],
+        "sources": [
+            "handbook.docx",
+            "policy.pdf"
+        ],
+        "retrieval_query": "What is the company's policy for underwater office working?",
+        "retrieval_fix_applied": false
+    }
+]

@@ -1,0 +1,47 @@
+
+CLIENT EVALUATION SUMMARY
+=========================
+
+Objective:
+Evaluate the company's document question-answering system.
+
+Evaluation configurations:
+
+1. Hybrid Search
+   Combines keyword-based BM25 search and semantic vector search.
+
+2. Hybrid Search with Reranking
+   Adds a CrossEncoder model to reorder retrieved documents by relevance.
+
+Business meaning of Faithfulness:
+Faithfulness measures whether the AI answer is supported by the
+company's actual documents. Higher faithfulness reduces unsupported
+or invented information.
+
+Business meaning of Context Precision:
+Context precision measures whether the retrieved documents are
+relevant to the employee's question. Better precision reduces
+irrelevant information and improves response quality.
+
+Golden Dataset:
+15 questions:
+12 answerable questions and 3 unanswerable questions.
+
+Failure Analysis:
+The three selected questions are recorded in failure_analysis.json.
+Failures are classified as retrieval, generation/fallback, or
+requiring manual review.
+
+Recommendation:
+Compare both configurations using the actual evaluation reports.
+The final configuration should prioritize factual accuracy,
+relevant document retrieval, and reliable handling of unknown questions.
+
+Evaluation integrity:
+No evaluation scores are fabricated. If RAGAS cannot run because
+of missing dependencies or API access, this limitation is recorded.
+
+RAGAS STATUS:
+Automated RAGAS scoring did not complete. Numerical scores are
+not reported. Resolve the recorded evaluator error before making
+a quantitative performance claim.

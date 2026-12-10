@@ -1,0 +1,37 @@
+{
+    "total_questions": 15,
+    "total_experiments": 30,
+    "total_failures": 3,
+    "failures": [
+        {
+            "config": "Config A - Hybrid Search",
+            "question_id": 4,
+            "question": "What are the maternity leave eligibility requirements?",
+            "reason": "Answerable question received unknown response.",
+            "answer": "I don't know based on the available documents.",
+            "sources": [
+                "policy.pdf"
+            ]
+        },
+        {
+            "config": "Config B - Hybrid + Reranker",
+            "question_id": 4,
+            "question": "What are the maternity leave eligibility requirements?",
+            "reason": "Answerable question received unknown response.",
+            "answer": "I don't know based on the available documents.",
+            "sources": [
+                "policy.pdf"
+            ]
+        },
+        {
+            "config": "Config B - Hybrid + Reranker",
+            "question_id": 9,
+            "question": "What is the resignation notice period?",
+            "reason": "Answerable question received unknown response.",
+            "answer": "I don't know based on the available documents.",
+            "sources": [
+                "policy.pdf"
+            ]
+        }
+    ]
+}

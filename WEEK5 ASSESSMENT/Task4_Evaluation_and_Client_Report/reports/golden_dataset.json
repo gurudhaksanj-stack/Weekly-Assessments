@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "question": "What is the recruitment process followed by the company?",
+        "answerable": true,
+        "ground_truth": "The process begins with manpower planning by HR in consultation with Functional Heads and Management. The relevant Functional Head or Line Manager completes an approved Manpower Requisition Form. HR then identifies suitable internal and external recruitment sources, such as internal job postings, media releases, campus recruitment, job portals, consultants and lateral selection."
+    },
+    {
+        "id": 2,
+        "question": "What is manpower planning?",
+        "answerable": true,
+        "ground_truth": "Manpower planning is the systematic assessment and forecasting of future employee demand and supply, and the deployment of skills in line with the approved business plan. HR carries it out in consultation with Functional Heads and Management."
+    },
+    {
+        "id": 3,
+        "question": "Which documents are required during employee joining?",
+        "answerable": true,
+        "ground_truth": "The joining documents listed in the policy include Aadhaar, PAN, three passport-size photographs, educational qualification documents, bank account details, experience or relieving letter where applicable, and last salary proof."
+    },
+    {
+        "id": 4,
+        "question": "What are the maternity leave eligibility requirements?",
+        "answerable": true,
+        "ground_truth": "The policy states that a woman employee who has worked at least 80 days in the 12 months preceding the expected delivery date is eligible for up to 26 weeks of maternity benefit, with no more than 8 weeks before the expected delivery date. For an employee with two or more surviving children, the period is 12 weeks, with no more than 6 weeks before the expected date. The policy also specifies written notice and medical proof."
+    },
+    {
+        "id": 5,
+        "question": "What is the paid leave policy during the first six months?",
+        "answerable": true,
+        "ground_truth": "Employees receive one paid leave per calendar month during the first six months and two paid leaves per month thereafter. An employee joining on or after the 10th day of a month is not entitled to paid leave for that first calendar month."
+    },
+    {
+        "id": 6,
+        "question": "How should employees mark their attendance?",
+        "answerable": true,
+        "ground_truth": "Employees must mark attendance on the office attendance machine when entering and leaving the office. If an in-time or out-time is not recorded, the attendance-machine data is treated as relevant. For official duty outside the office, attendance is based on confirmation from the concerned departmental head."
+    },
+    {
+        "id": 7,
+        "question": "When is the employee salary credited?",
+        "answerable": true,
+        "ground_truth": "Salary is credited directly to the employee's bank account monthly, no later than the 10th of each month. Salary slips are uploaded to the ESS portal on or after the 15th, once the payroll calendar is locked after statutory compliance."
+    },
+    {
+        "id": 8,
+        "question": "What medical insurance benefits are provided?",
+        "answerable": true,
+        "ground_truth": "The policy describes employee-only medical insurance with umbrella coverage of INR 200,000."
+    },
+    {
+        "id": 9,
+        "question": "What is the resignation notice period?",
+        "answerable": true,
+        "ground_truth": "The employee must submit a written resignation to the Line Manager, with a copy to HR, stating the effective date, proposed last working day and reason. The notice period is governed by the employee's appointment letter; the policy says the company reserves the right to change it."
+    },
+    {
+        "id": 10,
+        "question": "What is the duration of the performance improvement plan?",
+        "answerable": true,
+        "ground_truth": "The performance improvement plan duration is 30 to 90 days."
+    },
+    {
+        "id": 11,
+        "question": "What information is available in the employee records?",
+        "answerable": true,
+        "ground_truth": "The employee spreadsheet contains Employee, Department, Salary, Age and Location fields. The handbook also includes a small employee table with Employee, Department and Salary."
+    },
+    {
+        "id": 12,
+        "question": "Which employee information is maintained in the leave records?",
+        "answerable": true,
+        "ground_truth": "The leave spreadsheet contains Employee, Leave_Type, Days and Status fields. The handbook's leave summary also lists leave type, number of days and approval authority."
+    },
+    {
+        "id": 13,
+        "question": "What is the company's policy for employees working on Mars?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents."
+    },
+    {
+        "id": 14,
+        "question": "What is the company's cryptocurrency bonus policy?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents."
+    },
+    {
+        "id": 15,
+        "question": "What is the company's policy for underwater office working?",
+        "answerable": false,
+        "ground_truth": "I don't know based on the available documents."
+    }
+]
