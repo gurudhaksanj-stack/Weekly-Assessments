@@ -1,0 +1,22 @@
+{
+    "handbook.docx": {
+        "hash": "7356236fb16ad6be59f8bea71714f3c981d18d2a773f161acba48208f7f8f58a",
+        "last_synced_at": "2026-12-10T07:02:07.719034+00:00",
+        "chunk_count": 19
+    },
+    "leave_data.xlsx": {
+        "hash": "3c6e76b6159afd873dbbdc13e73825976ef60efea4cd060efdf97b94fdb7db00",
+        "last_synced_at": "2026-12-10T05:28:52.149219+00:00",
+        "chunk_count": 43
+    },
+    "policy.pdf": {
+        "hash": "a67a05dffe806d2d297a846910393b3e76abb1545c844dc13198a759f092821e",
+        "last_synced_at": "2026-12-10T05:28:52.431061+00:00",
+        "chunk_count": 144
+    },
+    "scanned_policy.pdf": {
+        "hash": "3e00a4551ff98c9336b0506daa9e8f16a90493f13a5da55dc0bf50e3f2a28067",
+        "last_synced_at": "2026-12-10T05:28:56.108325+00:00",
+        "chunk_count": 3
+    }
+}
